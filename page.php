@@ -1,0 +1,1 @@
+<?php get_header(); while(have_posts()):the_post(); ?><section class="page-hero"><div class="container"><div class="eyebrow">SURENMAH DIGITAL STUDIO</div><h1><?php the_title(); ?></h1></div></section><section class="container content-area"><article class="entry-content"><?php the_content(); ?></article></section><?php endwhile; get_footer(); ?>

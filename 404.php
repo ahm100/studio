@@ -1,0 +1,1 @@
+<?php get_header(); ?><section class="page-hero"><div class="container"><div class="eyebrow">404 · PAGE NOT FOUND</div><h1>این صفحه پیدا نشد.</h1><a class="btn primary" href="<?php echo esc_url(home_url('/')); ?>">بازگشت به خانه</a></div></section><?php get_footer(); ?>
