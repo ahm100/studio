@@ -102,7 +102,7 @@ $services_url = $page_url('services');
             <article class="highlight">
                 <small>02 / SOFTWARE ENGINEERING</small>
                 <div class="service-icon">⌘</div>
-                <h3><?php echo $is_en ? 'Custom Software Development' : 'توسعه نرمافزار اختصاصی'; ?></h3>
+                <h3><?php echo $is_en ? 'Custom Software Development' : 'توسعه نرم‌افزار اختصاصی'; ?></h3>
                 <p><?php echo $is_en ? 'Analysis, design, and development of web applications, APIs, and digital platforms with maintainable architecture.' : 'تحلیل، طراحی و پیادهسازی سامانههای تحت وب، API و پلتفرمهای دیجیتال با معماری قابل نگهداری.'; ?></p>
                 <a href="<?php echo esc_url($services_url); ?>"><?php echo $is_en ? 'Explore Services ↗' : 'جزئیات خدمات ↗'; ?></a>
             </article>
@@ -132,7 +132,7 @@ $services_url = $page_url('services');
         <?php if ($is_en) : ?>
             <p>Behind every successful product are a clear problem, sound decisions, and precise execution. With experience in software engineering, digital product development, and emerging technologies, Surenmah focuses on building solutions that create real business value.</p>
         <?php else : ?>
-            <p>پشت هر محصول موفق، مسئلهای روشن، تصمیمهای درست و اجرای دقیق قرار دارد. سورنماه با تجربه در مهندسی نرمافزار، توسعه محصولات دیجیتال و فناوریهای نو، روی ساخت راهکارهایی تمرکز میکند که برای کسبوکار ارزش واقعی ایجاد کنند.</p>
+            <p>پشت هر محصول موفق، مسئلهای روشن، تصمیمهای درست و اجرای دقیق قرار دارد. سورنماه با تجربه در مهندسی نرم‌افزار، توسعه محصولات دیجیتال و فناوریهای نو، روی ساخت راهکارهایی تمرکز میکند که برای کسبوکار ارزش واقعی ایجاد کنند.</p>
         <?php endif; ?>
     </div>
 </section>
@@ -192,11 +192,11 @@ $services_url = $page_url('services');
                 <p>Get in touch to discuss your website, software project, or business idea.</p>
             <?php else : ?>
                 <h2>بیایید چیزی <em>ارزشمند</em> بسازیم.</h2>
-                <p>برای طراحی سایت، توسعه نرمافزار یا بررسی ایدهتان با ما در ارتباط باشید.</p>
+                <p>برای طراحی سایت، توسعه نرم‌افزار یا بررسی ایده‌تان با ما در ارتباط باشید.</p>
             <?php endif; ?>
         </div>
         <a class="btn light" href="<?php echo esc_url($contact_url); ?>">
-            <?php echo $is_en ? 'Start a Conversation ↗' : 'شروع گفتوگو ↗'; ?>
+            <?php echo $is_en ? 'Start a Conversation ↗' : 'شروع گفت‌وگو ↗'; ?>
         </a>
     </div>
 </section>

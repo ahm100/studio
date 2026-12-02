@@ -10,8 +10,8 @@ function surenmah_setup(){
 }
 add_action('after_setup_theme','surenmah_setup');
 function surenmah_assets(){
- wp_enqueue_style('surenmah-font','https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap',[],null);
- wp_enqueue_style('surenmah-style',get_stylesheet_uri(),['surenmah-font'],'1.1.0');
+
+ wp_enqueue_style('surenmah-style',get_stylesheet_uri(),[],'1.2.0');
  wp_enqueue_script('surenmah-script',get_template_directory_uri().'/assets/js/theme.js',[], '1.1.0',true);
 }
 add_action('wp_enqueue_scripts','surenmah_assets');
